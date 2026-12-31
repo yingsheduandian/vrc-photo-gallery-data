@@ -2,6 +2,23 @@
   "schemaVersion": 1,
   "mode": "public",
   "title": "VRC 照片展览馆 · 公共展览模式",
-  "updatedAt": "2026-12-31T09:30:00Z",
-  "exhibits": []
+  "updatedAt": "2026-12-31T02:49:06Z",
+  "exhibits": [
+    {
+      "id": "test",
+      "title": "VRC Photo Gallery / Loading test",
+      "authorId": "gallery-test",
+      "authorName": "VRC Photo Gallery",
+      "status": "approved",
+      "visibility": "public",
+      "booth": 1,
+      "image": {
+        "url": "https://yingsheduandian.github.io/vrc-photo-gallery-data/exhibits/test.jpg",
+        "questUrl": "https://yingsheduandian.github.io/vrc-photo-gallery-data/exhibits/test_quest.jpg",
+        "width": 1600,
+        "height": 1067
+      },
+      "createdAt": "2026-12-31T02:49:06Z"
+    }
+  ]
 }
